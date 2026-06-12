@@ -1,0 +1,8 @@
+title: My Awesome Site
+description: A static site built with mysite generator
+baseURL: /
+theme: dark
+permalink: /posts/:slug/
+port: 1313
+language: zh-cn
+author: Your Name

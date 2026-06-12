@@ -1,0 +1,33 @@
+{
+  "name": "mysite",
+  "version": "0.1.0",
+  "description": "A static site generator like Hugo/Jekyll",
+  "main": "dist/cli.js",
+  "bin": {
+    "mysite": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "static-site-generator",
+    "markdown",
+    "ssg"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "highlight.js": "^11.9.0",
+    "js-yaml": "^4.1.0",
+    "ws": "^8.14.0"
+  },
+  "devDependencies": {
+    "@types/highlight.js": "^9.12.4",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.10.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.3.0"
+  }
+}
